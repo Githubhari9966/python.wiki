@@ -1,4 +1,4 @@
-Name: velivela hari naga raju
+Name: velivela Hari Naga Raju
 
 Hello welcome to the lab assignment 1 wiki.
 
