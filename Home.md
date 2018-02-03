@@ -25,6 +25,8 @@ in part b, we need to perform the longest word present in the given sentence. He
 
 ![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-2%20output%20c.JPG)
 
+coming to part c, we need to write the code to get the output as reverse the words present in the given sentence. here are the code and the it's output
+
 
 
 
