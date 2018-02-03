@@ -21,4 +21,8 @@ the output obtained after running the code
 
 in part b, we need to perform the longest word present in the given sentence. Here are the code and it's output:
 
+![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-2-c%20code.JPG)
+
+
+
 
