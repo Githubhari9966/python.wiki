@@ -14,3 +14,6 @@ the output obtained after running the code
 
 ![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-1%20output2.JPG)
 
+  coming to the second question, in part a we need to find the middle words present in the given sentence. For that the split command is used to split the sentences according to the spaces. After that perform the operation to calculate the remainder by dividing with 2. If the remainder is equal to one then print the word exactly present in the middle of the sentence. otherwise print the middle two words present in the sentence.
+ here are the code and it's output.
+
