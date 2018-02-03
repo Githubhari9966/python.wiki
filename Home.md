@@ -29,6 +29,8 @@ coming to part c, we need to write the code to get the output as reverse the wor
 
 ![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-2-b%20code.JPG)
 
+![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-2%20output%20b.JPG)
+
 
 
 
