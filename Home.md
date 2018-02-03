@@ -31,6 +31,10 @@ coming to part c, we need to write the code to get the output as reverse the wor
 
 ![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-2%20output%20b.JPG)
 
+   coming to the third question we need write the code to find the triplets whose sum is equal to zero from the given sequence. For that we need to run the three loops. 
+here are code and it's output:
+
+![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-3%20code.JPG)
 
 
 
