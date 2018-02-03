@@ -10,3 +10,5 @@ the output obtained after running the code
 
 ![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-1%20output1.JPG)
 
+![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-1%20output2.JPG)
+
