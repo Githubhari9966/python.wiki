@@ -43,6 +43,8 @@ here are code and it's output:
 
 ![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-4%20code.JPG)
 
+![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-4%20output.JPG)
+
 
 
 
