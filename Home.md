@@ -23,6 +23,8 @@ in part b, we need to perform the longest word present in the given sentence. He
 
 ![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-2-c%20code.JPG)
 
+![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-2%20output%20c.JPG)
+
 
 
 
