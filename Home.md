@@ -41,6 +41,7 @@ here are code and it's output:
    In fourth question we need to find the list of students present in the both classes from the given list of students. but here i took low number of arguments. 
 here are code and it's output:
 
+![](https://github.com/Githubhari9966/python/blob/master/lab1/documentation/lab1-4%20code.JPG)
 
 
 
