@@ -54,3 +54,5 @@ Your submission code should point out where all these things are present
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/LAB2-3.1%20CODE.JPG)
 
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/LAB2-3.2%20CODE.JPG)
+
