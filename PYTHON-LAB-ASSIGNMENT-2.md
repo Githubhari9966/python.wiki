@@ -52,4 +52,5 @@ Create instances of all classes and show the relationship between them.
 Your submission code should point out where all these things are present
  For that the code is as follows:
 
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/LAB2-3.1%20CODE.JPG)
 
