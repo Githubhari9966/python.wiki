@@ -42,3 +42,14 @@ for this code the output is:
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/lab2-2.2%20output.JPG)
 
+3.
+  For the third question there is requirement to write the code which consists of 
+code should have at least five classes, code should have _init_ constructor in all the classes, code should show inheritance at least once code should have one super call 
+Use of self is required 
+Use at least one private data member in your code. 
+Use multiple Inheritance at least once 
+Create instances of all classes and show the relationship between them. 
+Your submission code should point out where all these things are present
+ For that the code is as follows:
+
+
