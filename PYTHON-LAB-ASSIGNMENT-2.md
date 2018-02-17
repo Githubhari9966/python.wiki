@@ -65,4 +65,7 @@ For the fourth question we need to write the code to find the number which has h
 Suppose that there is random integer set generated from 0 to 20 of size 15.
 For that the code is as follows:
 
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/LAB2-4%20CODE.JPG)
+
+and the output shows the value present in the array which has maximum frequency.
 
