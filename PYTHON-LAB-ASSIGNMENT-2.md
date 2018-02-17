@@ -60,3 +60,9 @@ the output is as follows:
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/lab2-3%20output.JPG)
 
+4.
+For the fourth question we need to write the code to find the number which has highest frequency in the given array.
+Suppose that there is random integer set generated from 0 to 20 of size 15.
+For that the code is as follows:
+
+
