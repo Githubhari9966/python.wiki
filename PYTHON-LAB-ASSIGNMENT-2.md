@@ -17,3 +17,8 @@ after running this code we get the output of the bokks in the range of min and m
 
 2. 
 With any given number n,  In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the following: a)Display contact by name b)Display contact by number c)Edit contact by name d)exit
+
+    for this we need to write the code like access the complete information regarding the dictionaries through entering the contact name. there is also a requirement to display the contact information present in the dictionary by entering the mobile number.
+ here is the code:
+
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/LAB2-2.1%20CODE.JPG)
