@@ -69,3 +69,9 @@ For that the code is as follows:
 
 and the output shows the value present in the array which has maximum frequency.
 
+https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/lab2-4output.JPG
+
+
+
+                                                   *** Thank You ***
+
