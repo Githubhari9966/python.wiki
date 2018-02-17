@@ -1,4 +1,7 @@
 HELLO WELCOME TO THE PYTHON LAB ASSIGNMENT 2 WIKI:
+                                                                              NAME: HARI NAGA RAJU VELIVELA
+                                                                              CLASS ID :53
+
 
 1. 
 Consider a shop UMKC with dictionary of all book items with their prices. Write a program to find the books from the dictionary in the range given by user. 
