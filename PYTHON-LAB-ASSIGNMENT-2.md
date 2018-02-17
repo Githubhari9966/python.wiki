@@ -14,3 +14,6 @@ here is the code snippets and the output also:
 after running this code we get the output of the bokks in the range of min and max values, and the output snippet is:
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/lab2-1.JPG)
+
+2. 
+With any given number n,  In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the following: a)Display contact by name b)Display contact by number c)Edit contact by name d)exit
