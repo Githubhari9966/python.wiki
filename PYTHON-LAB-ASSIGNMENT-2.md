@@ -6,3 +6,4 @@ For the first question there is a requirement to write the code for displaying o
         After that append function is used to list the resulted items and used the join function to combine all the books available to the user within the given price range.
 here is the code snippets and the output also:
 
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/LAB2-1%20CODE.JPG)
