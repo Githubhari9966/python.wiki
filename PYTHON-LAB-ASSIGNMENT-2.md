@@ -40,3 +40,5 @@ for this the code is as follows:
 
 for this code the output is:
 
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/lab2-2.2%20output.JPG)
+
