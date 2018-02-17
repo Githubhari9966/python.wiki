@@ -10,3 +10,7 @@ For the first question there is a requirement to write the code for displaying o
 here is the code snippets and the output also:
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/LAB2-1%20CODE.JPG)
+
+after running this code we get the output of the bokks in the range of min and max values, and the output snippet is:
+
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/lab2-1.JPG)
