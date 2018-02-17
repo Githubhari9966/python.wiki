@@ -1,6 +1,9 @@
 HELLO WELCOME TO THE PYTHON LAB ASSIGNMENT 2 WIKI:
 
 1. 
+Consider a shop UMKC with dictionary of all book items with their prices. Write a program to find the books from the dictionary in the range given by user. 
+
+
 For the first question there is a requirement to write the code for displaying of book details from the UMKC bookstore. For that a dictionary is defined, in which the name of the book and it’s price are displayed as key, value pairs respectively.
           The program takes the minimum and maximum price from the user and it compares those prices with the values present in the dictionary.
         After that append function is used to list the resulted items and used the join function to combine all the books available to the user within the given price range.
