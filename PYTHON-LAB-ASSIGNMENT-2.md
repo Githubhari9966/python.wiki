@@ -34,3 +34,9 @@ the output is:
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/lab2-2.1output.JPG)
 
 after that i need to edit the mobile number present in the dictionary but i need to do the access the dictionary by search the name of the person present in the dictionary.
+for this the code is as follows:
+
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/DOCUMENTATION/LAB2-2.2%20CODE.JPG)
+
+for this code the output is:
+
