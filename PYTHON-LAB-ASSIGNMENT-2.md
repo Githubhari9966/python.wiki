@@ -76,5 +76,5 @@ https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT2/
 
 
 
-                                                   *** Thank You ***
+                                          *** Thank You ***
 
