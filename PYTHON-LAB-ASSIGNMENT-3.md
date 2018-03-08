@@ -26,6 +26,14 @@ the output snippets is
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/LAB3-2%20OUTPUT.JPG)
 
+Question 3:
+
+for the third question we need to perform the lemmatization techniques on the given text file. for this before we need to perform the tokenization techniques to convert the text into the list of words present in the text. Tokenization converts that spaces text into list.
+here is the code:
+
+
+
+
 
 
 
