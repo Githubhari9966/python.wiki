@@ -69,6 +69,8 @@ and the output is:
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/lab3-4%20output.JPG)
 
+As K value is very low the prediction accuracy is extremely good, but as K value increases the accuracy is gradually decreases.
+
 
 
 
