@@ -37,7 +37,13 @@ here is the code:
 
 the outputs are:
 
+here the text is generated which we want to lemmatize
+
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/lab3-3.1%20output.JPG)
+
+
+
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/lab3-3.2%20output.JPG)
 
 
 
