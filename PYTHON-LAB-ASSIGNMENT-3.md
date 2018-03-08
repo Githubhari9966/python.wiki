@@ -9,8 +9,9 @@ here there is a requirement to perform the linear Discriminant Analysis on any o
 here are the code snippets and the outputs:
 
 
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/LAB3-1%20CODE.JPG)
 
-the output is
+and the output is
 
 
 
