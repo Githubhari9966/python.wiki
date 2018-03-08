@@ -13,6 +13,7 @@ here are the code snippets and the outputs:
 
 and the output is
 
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/lab3%20-1%20output.JPG)
 
 
 
