@@ -22,6 +22,10 @@ in the third question we need to implement the SVM on the data set. and after th
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/LAB3-2%20CODE.JPG)
 
+the output snippets is
+
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/LAB3-2%20OUTPUT.JPG)
+
 
 
 
