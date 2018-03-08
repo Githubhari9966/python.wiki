@@ -45,7 +45,8 @@ here the Tokenization method find the list withe the text present in the sample.
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/lab3-3.2%20output.JPG)
 
-now, the lemmatization technique starts here:
+now, the lemmatization technique starts here, after lemmatization the output is as follows:
+
 
 
 
