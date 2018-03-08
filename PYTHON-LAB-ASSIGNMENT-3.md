@@ -15,9 +15,12 @@ and the output is
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/lab3%20-1%20output.JPG)
 
+
 Question2:
 
 in the third question we need to implement the SVM on the data set. and after that we need to find out the accuracy of the model when we are using the two kernel methods,linear kernel and RBF kernel. for that he code snippets are
+
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/LAB3-2%20CODE.JPG)
 
 
 
