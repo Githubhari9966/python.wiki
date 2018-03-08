@@ -72,7 +72,7 @@ and the output is:
 As K value is very low the prediction accuracy is extremely good, but as K value increases the accuracy is gradually decreases.
 
 
-                      ********************************   Thank you   *******************************
+            ********************************   Thank you   *******************************
 
 
 
