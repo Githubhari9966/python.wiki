@@ -4,7 +4,7 @@ HELLO welcome to the python lab assignment-3 wiki:
 
 
 Question1:
-here there is a requirement to perform the linear Discriminant Analysis on any of the data set. here in this case i pick the data set regarding the temperature. 
+here there is a requirement to perform the linear Discriminant Analysis on any of the data set. here in this case i pick the data set regarding the temperature. with performing the linear discriminant analysis on the given data set there we get a decision regarding whether rain fall occur or not with given set of condition.
 
 
 
