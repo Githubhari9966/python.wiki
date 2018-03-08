@@ -33,6 +33,8 @@ here is the code:
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/LAB3-3.1%20CODE.JPG)
 
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/LAB3-3.2%20CODE.JPG)
+
 
 
 
