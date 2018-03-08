@@ -41,9 +41,13 @@ here the text is generated which we want to lemmatize
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/lab3-3.1%20output.JPG)
 
-
+here the Tokenization method find the list withe the text present in the sample.txt file which is given as input to the program.
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/lab3-3.2%20output.JPG)
+
+now, the lemmatization technique starts here:
+
+
 
 
 
