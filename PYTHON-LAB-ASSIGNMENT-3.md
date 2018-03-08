@@ -57,6 +57,14 @@ the concatenated output is here:
 
 ![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/lab3-3.5%20output.JPG)
 
+Question4:
+ 
+for the third question we need to calculate the accuracy when we perform KNN model on the given data set.
+
+here is the code:
+
+
+
 
 
 
