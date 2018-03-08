@@ -47,6 +47,12 @@ here the Tokenization method find the list withe the text present in the sample.
 
 now, the lemmatization technique starts here, after lemmatization the output is as follows:
 
+![](https://github.com/Githubhari9966/python/blob/master/PYTHON%20LAB%20ASSIGNMENT3/DOCUMENTATION/lab3-3.3%20output.JPG)
+
+here we need to calculate the bigrams present in the text, and the output is as follows:
+
+
+
 
 
 
