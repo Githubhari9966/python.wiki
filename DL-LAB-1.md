@@ -14,7 +14,7 @@ Tensorflow is a python opensource Machine Learning library, is used for build th
 the given figure compares the wide model (logistic regression with sparse features and transformations), a deep model (feed forward neural network with an embedding layer and several hidden layers) and wide&deep model(joint training of both). 
 
   
-      logistic regression is the one of the most important machine learning algorithm for the binary classification.
+      logistic regression is the one of the most important machine learning algorithm for the binary classification.logistic regression predictions are discrete(only specific values and categories are allowed).
  the code snippets for the logistic regression is shown below:
 
 
