@@ -38,3 +38,6 @@ we can observe the above iterations and their respective loss, the loss is decre
 finally the Tensorflow chart is like: 
 
 
+![](https://github.com/Githubhari9966/python/blob/master/Deep%20Learning%20lab%201/documentation/tensor1.JPG)
+
+
