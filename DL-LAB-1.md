@@ -34,4 +34,7 @@ after running the code we can observe the loss at each iteration, and those snip
 ![](https://github.com/Githubhari9966/python/blob/master/Deep%20Learning%20lab%201/documentation/ite3.JPG)
 
 
+we can observe the above iterations and their respective loss, the loss is decreasing when the number of iterations are increased. 
+finally the Tensorflow chart is like: 
+
 
