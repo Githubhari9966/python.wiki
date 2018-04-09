@@ -21,4 +21,7 @@ the given figure compares the wide model (logistic regression with sparse featur
 ![](https://github.com/Githubhari9966/python/blob/master/Deep%20Learning%20lab%201/documentation/pro%201.JPG)
 
 
+![](https://github.com/Githubhari9966/python/blob/master/Deep%20Learning%20lab%201/documentation/pro%202.JPG)
+
+
 
