@@ -16,3 +16,9 @@ the given figure compares the wide model (logistic regression with sparse featur
   
       logistic regression is the one of the most important machine learning algorithm for the binary classification.
  the code snippets for the logistic regression is shown below:
+
+
+![](https://github.com/Githubhari9966/python/blob/master/Deep%20Learning%20lab%201/documentation/pro%201.JPG)
+
+
+
