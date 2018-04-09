@@ -11,6 +11,7 @@ Tensorflow is a python opensource Machine Learning library, is used for build th
 
 ![](https://github.com/Githubhari9966/python/blob/master/Deep%20Learning%20lab%201/documentation/tf%20fig.JPG) 
 
+the given figure compares the wide model (logistic regression with sparse features and transformations), a deep model (feed forward neural network with an embedding layer and several hidden layers) and wide&deep model(joint training of both). 
 
   
       logistic regression is the one of the most important machine learning algorithm for the binary classification.
