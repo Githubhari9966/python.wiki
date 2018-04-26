@@ -26,14 +26,22 @@ the tensorflow output is:
 ![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/TENSOR_1.JPG)
 
 the accuracy and loss plots are:
+
+
 ![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/ACCURACY_2.JPG)
 
 ![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/LOSS.JPG)
 
 
-
 the iterations with loss and accuracy are:
+
+
 ![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/ITERATION_6.JPG)
+
+![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/ITEARTION_8.JPG)
+
+
+                                            thank you
 
 
 
