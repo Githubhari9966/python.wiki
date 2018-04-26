@@ -32,4 +32,9 @@ the accuracy and loss plots are:
 
 
 
+the iterations with loss and accuracy are:
+![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/ITERATION_6.JPG)
+
+
+
                  
