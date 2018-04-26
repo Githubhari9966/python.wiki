@@ -28,4 +28,8 @@ the tensorflow output is:
 the accuracy and loss plots are:
 ![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/ACCURACY_2.JPG)
 
+![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/LOSS.JPG)
+
+
+
                  
