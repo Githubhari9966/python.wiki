@@ -19,13 +19,21 @@ the structure of the CNN model is:
 
 steps: 
 > the first step is fetch the labeled training data of the sentences, process them into set of vectors and split them into training and testing sets.
+
 > tokenize the sentence and generate the labels
+
 > padding.
+
 >build the vocabulary mapping from token to index based on the sentences
+
  returns vocabulary mapping and inverse vocabulary mapping.
+
 >map the sentences and labels to vectors based on the vocabulary.
+
 >train the data
+
 >setup some placeholders for input and output of the network, then define first layer and then embedding layer, which learns map word vectors into lower dimensional vector space.
+
 >define the Convolution filter size
 
 
