@@ -26,7 +26,7 @@ steps:
 
 >build the vocabulary mapping from token to index based on the sentences
 
- returns vocabulary mapping and inverse vocabulary mapping.
+  returns vocabulary mapping and inverse vocabulary mapping.
 
 >map the sentences and labels to vectors based on the vocabulary.
 
