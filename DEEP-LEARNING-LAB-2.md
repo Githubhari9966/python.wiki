@@ -19,5 +19,8 @@ the structure of the CNN model is:
 
 the screen shots of the code:
 
+![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/SOURCE/L2%20DL.py)
+
+the tensorflow output is:
 
                  
