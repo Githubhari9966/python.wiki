@@ -23,4 +23,6 @@ the screen shots of the code:
 
 the tensorflow output is:
 
+![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/TENSOR_1.JPG)
+
                  
