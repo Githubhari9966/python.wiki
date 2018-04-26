@@ -16,4 +16,8 @@ the structure of the CNN model is:
 
 ![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/snip.JPG)
 
+
+the screen shots of the code:
+
+
                  
