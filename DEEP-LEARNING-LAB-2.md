@@ -1,1 +1,16 @@
-welcome deep learning lab 2
+Welcome to Deep-learning lab assignment-2 wiki:
+
+
+                                                                name: hari naga raju velivela
+
+Objective:
+
+To perform the text classification using the CNN model in Tensorflow:
+
+CNN model:
+   
+      one of the desirable property of CNN is that it preserves 2D spatial orientation in Computer vision.but the texts applied to the CNN model is one dimensional structure.
+
+the structure of the CNN model is:
+
+                 
