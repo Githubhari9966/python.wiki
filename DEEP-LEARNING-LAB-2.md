@@ -9,8 +9,11 @@ To perform the text classification using the CNN model in Tensorflow:
 
 CNN model:
    
-      one of the desirable property of CNN is that it preserves 2D spatial orientation in Computer vision.but the texts applied to the CNN model is one dimensional structure.
+      one of the desirable property of CNN is that it preserves 2D spatial orientation in Computer vision,
+but the texts applied to the CNN model is one dimensional structure.
 
 the structure of the CNN model is:
+
+![](https://github.com/Githubhari9966/python/blob/master/DEEP%20LEARNING%20LAB%202/DOCUMENTATION/snip.JPG)
 
                  
