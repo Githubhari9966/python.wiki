@@ -1,1 +1,1 @@
-                         Welcome to ICP 7 for DEEP learning.
+                         Welcome to ICP 7 for Deep learning.
