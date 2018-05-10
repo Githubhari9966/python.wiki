@@ -12,4 +12,8 @@ performance metrics like accuracy loss,..etc.
 ********CNN Model:********
 
 one of the desirable property of CNN is that it preserves 2D spatial orientation in computer vision.but the text is one dimensional.the input to the network is divided into the matrix formation.
-after that the convolution operation is performed with the designed filters. the feature mapping technique will convert max pooling operation and gives the max value appeared in those pixels after performing the convolution
+
+after that the convolution operation is performed with the designed filters. the feature mapping technique will convert max pooling operation and gives the max value appeared in those pixels after performing the convolution.
+basically max pooling performed with 1-max.
+
+after performing 1-max pooling we are certain to have fixed length vector of filters size used in the CNN model.
