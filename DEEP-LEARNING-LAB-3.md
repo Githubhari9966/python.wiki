@@ -18,3 +18,6 @@ basically max pooling performed with 1-max.
 
 after performing 1-max pooling we are certain to have fixed length vector of filters size used in the CNN model.
 the fixed length vector can be feed into softmax layer to perform the classification. the error from the classification is then back propagated.
+
+![](https://github.com/Githubhari9966/python/blob/master/DEEPLEARNING%20LAB%20ASSIGNMENT%203/Documentation/CNN%20image.JPG)
+
