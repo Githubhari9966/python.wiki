@@ -1,6 +1,6 @@
-                                DEEP LEARNING LAB ASSIGNMENT 3
+                                    DEEP LEARNING LAB ASSIGNMENT 3
 
-Intoduction:
+****Intoduction****:
 perform the Text classification using the deeplearninig methods of CNN, RNN, LSTM.
 
 Objective:
