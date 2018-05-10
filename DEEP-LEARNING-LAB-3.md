@@ -56,6 +56,11 @@ the output for RNN text classification, as the steps are increasing the better a
 
 ********LSTM text Classification:********
 
+Long Short Term Memory network was introduced to specifically address the issue of learning long-term dependencies which 
+were encountered in RNN model.The LSTM maintains the separate memory cell inside it that updates and exposes the content
+only when deemed necessary.
+
+ 
 
 
 
