@@ -33,4 +33,13 @@ code for the CNN model is:
 ![](https://github.com/Githubhari9966/python/blob/master/DEEPLEARNING%20LAB%20ASSIGNMENT%203/Documentation/CNN%20output.JPG)
 
 
+********RNN model:********
+
+the Recurrent neural network is able to process the sequence of arbitrary length by recursively applying a transition function to its hidden state vector of the input sequence. the activation function in the RNN model Is zero when Time t=0 
+and function of f(ht1,xt) when t!=0.
+
+here the mapping the input sequence to the fixed size vector using one RNN and the feed to the vector of softmax layer for classification or other tasks.
+
+
+
 
