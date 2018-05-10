@@ -60,8 +60,7 @@ Long Short Term Memory network was introduced to specifically address the issue 
 were encountered in RNN model.The LSTM maintains the separate memory cell inside it that updates and exposes the content
 only when deemed necessary.
 
-![]
-(https://github.com/Githubhari9966/python/blob/master/DEEPLEARNING%20LAB%20ASSIGNMENT%203/Documentation/LSTM%20image.JPG)
+
 
 the code snippets are :
 
