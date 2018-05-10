@@ -61,6 +61,7 @@ were encountered in RNN model.The LSTM maintains the separate memory cell inside
 only when deemed necessary.
 
 
+![](https://github.com/Githubhari9966/python/blob/master/DEEPLEARNING%20LAB%20ASSIGNMENT%203/Documentation/LSTM%20image.JPG)
 
 the code snippets are :
 
@@ -79,6 +80,9 @@ the output are:
 by observing the three methods for text classification CNN have the better results in accuracy. loss also decreased when
 the number of steps is increases.
 in LSTM compared with RNN the performance is better because the problem occurred in the RNN is overcome by LSTM.
+
+
+                                         ******* thank you*******
 
 
 
