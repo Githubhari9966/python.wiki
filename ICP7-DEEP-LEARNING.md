@@ -10,4 +10,6 @@ code:
 
 ![](https://github.com/Githubhari9966/python/blob/master/ICP7/DOCUMENTATION/code2.JPG)
 
+![](https://github.com/Githubhari9966/python/blob/master/ICP7/DOCUMENTATION/code3.JPG)
+
 
