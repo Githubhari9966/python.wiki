@@ -8,3 +8,8 @@ perform the Text classification using the deeplearninig methods of CNN, RNN, LST
 
 the main objective for this task is observe the results of the each three models with respect to those 
 performance metrics like accuracy loss,..etc. 
+
+********CNN Model:********
+
+one of the desirable property of CNN is that it preserves 2D spatial orientation in computer vision.but the text is one dimensional.the input to the network is divided into the matrix formation.
+after that the convolution operation is performed with the designed filters.
