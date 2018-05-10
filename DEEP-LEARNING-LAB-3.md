@@ -40,6 +40,8 @@ and function of f(ht1,xt) when t!=0.
 
 here the mapping the input sequence to the fixed size vector using one RNN and the feed to the vector of softmax layer for classification or other tasks.
 
+![](https://github.com/Githubhari9966/python/blob/master/DEEPLEARNING%20LAB%20ASSIGNMENT%203/Documentation/RNN%20image.JPG)
+
 
 
 
