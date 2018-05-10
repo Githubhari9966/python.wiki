@@ -3,3 +3,7 @@
 with  a small change in the code 
 
 ****env = gym.make('MountainCar-v0')**** 
+
+code:
+
+![](https://github.com/Githubhari9966/python/blob/master/ICP7/DOCUMENTATION/code1.JPG)
