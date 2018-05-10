@@ -18,7 +18,7 @@ the output is:
 
 
 
-![](https://github.com/Githubhari9966/python/blob/master/ICP7/DOCUMENTATION/code4.JPG)
+![](https://github.com/Githubhari9966/python/blob/master/ICP7/DOCUMENTATION/ICP7-1%20OUTPUT.JPG)
 
 
 
