@@ -12,4 +12,10 @@ code:
 
 ![](https://github.com/Githubhari9966/python/blob/master/ICP7/DOCUMENTATION/code3.JPG)
 
+![](https://github.com/Githubhari9966/python/blob/master/ICP7/DOCUMENTATION/code4.JPG)
+
+the output is:
+
+
+
 
