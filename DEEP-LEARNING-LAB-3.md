@@ -23,3 +23,4 @@ the fixed length vector can be feed into softmax layer to perform the classifica
 
 code for the CNN model is:
 
+
