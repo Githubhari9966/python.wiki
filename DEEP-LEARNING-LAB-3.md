@@ -54,6 +54,11 @@ the output for RNN text classification, as the steps are increasing the better a
 ![](https://github.com/Githubhari9966/python/blob/master/DEEPLEARNING%20LAB%20ASSIGNMENT%203/Documentation/RNN%20out2.JPG)
 
 
+********LSTM text Classification:********
+
+
+
+
 
 
 
