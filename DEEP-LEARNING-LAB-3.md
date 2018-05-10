@@ -17,3 +17,4 @@ after that the convolution operation is performed with the designed filters. the
 basically max pooling performed with 1-max.
 
 after performing 1-max pooling we are certain to have fixed length vector of filters size used in the CNN model.
+the fixed length vector can be feed into softmax layer to perform the classification. the error from the classification is then back propagated.
