@@ -7,3 +7,7 @@ with  a small change in the code
 code:
 
 ![](https://github.com/Githubhari9966/python/blob/master/ICP7/DOCUMENTATION/code1.JPG)
+
+![](https://github.com/Githubhari9966/python/blob/master/ICP7/DOCUMENTATION/code2.JPG)
+
+
