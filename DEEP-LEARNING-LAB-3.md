@@ -70,6 +70,11 @@ the code snippets are :
 
 ![](https://github.com/Githubhari9966/python/blob/master/DEEPLEARNING%20LAB%20ASSIGNMENT%203/Documentation/LSTM%20code%202.JPG)
 
+the output are:
+
+![](https://github.com/Githubhari9966/python/blob/master/DEEPLEARNING%20LAB%20ASSIGNMENT%203/Documentation/LSTM%20out2.JPG)
+
+
 
 
 
