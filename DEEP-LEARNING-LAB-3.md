@@ -49,7 +49,9 @@ the code snippets for the RNN text classification is:
 
 ![](https://github.com/Githubhari9966/python/blob/master/DEEPLEARNING%20LAB%20ASSIGNMENT%203/Documentation/RNN%20code%202.JPG)
 
+the output for RNN text classification, as the steps are increasing the better accuracy.
 
+![](https://github.com/Githubhari9966/python/blob/master/DEEPLEARNING%20LAB%20ASSIGNMENT%203/Documentation/RNN%20out2.JPG)
 
 
 
